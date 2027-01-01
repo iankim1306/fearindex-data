@@ -1,1 +1,1 @@
-{"current_score":35,"current_label":"fear","band":5,"sample_count":71,"avg_return_30d":0.6,"avg_return_90d":6.4,"examples":[{"date":"2026-07-29","score":35,"return_90d":4.9},{"date":"2026-06-10","score":36,"return_90d":6.2},{"date":"2026-04-10","score":40,"return_90d":9.8}]}
+{"current_score":27,"current_label":"fear","band":5,"sample_count":55,"avg_return_30d":3.6,"avg_return_90d":11.3,"examples":[{"date":"2026-04-08","score":32,"return_90d":11.1},{"date":"2026-04-07","score":23,"return_90d":13.1},{"date":"2026-04-06","score":25,"return_90d":13.2}]}
